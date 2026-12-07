@@ -1,0 +1,30 @@
+# MIMIC-IV data: never commit (PhysioNet data use agreement)
+# Data/ keeps only its own .gitignore so the folder exists in the repo
+Data/*
+!Data/.gitignore
+mimic_variable_catalog.csv
+*.csv
+*.csv.gz
+*.parquet
+*.rds
+*.RData
+*.zip
+
+# Knitted HTML can embed data; only the checked PDFs are shared
+*.html
+*_files/
+*_cache/
+
+# Personal notes and course handouts (not part of the submission)
+Brainstorming Ideas.txt
+Drug use cases.xlsx
+ci420-projects.pdf
+project meeting notes.txt
+
+# Local clutter
+logs/
+__pycache__/
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
